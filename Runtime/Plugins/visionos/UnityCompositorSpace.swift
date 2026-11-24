@@ -55,8 +55,6 @@ var unityVisionOSCompositorSpace: some Scene {
             compositorBridge?.perform(Selector(("setLayerRenderer:")), with: layerRenderer)
             settingsBridge?.perform(Selector(("setHighQualityRecordingModeEnabled:")), with: VisionOSEnableHighQualityRecordingMode)
             settingsBridge?.perform(Selector(("setFoveatedRenderingEnabled:")), with: VisionOSEnableFoveation)
-            settingsBridge?.perform(Selector(("setSkipPresentToMainScreen:")), with: VisionOSSkipPresent)
-            settingsBridge?.perform(Selector(("setEDRHeadroom:")), with: VisionOSEDRHeadroom)
 
             setIsImmersiveSpaceReady(true)
             setLayerRenderer(layerRenderer)

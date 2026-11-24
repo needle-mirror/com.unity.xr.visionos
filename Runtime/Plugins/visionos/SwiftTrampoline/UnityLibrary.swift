@@ -69,6 +69,12 @@ class UnityLibrary: UIResponder, UIApplicationDelegate, UnityFrameworkListener {
             }
         }
 
+        // The display subsystem copies these into its rendering caps while the engine starts, before the
+        // compositor layer opens.
+        let settingsBridge = NSClassFromString("UnityVisionOSSettingsBridge") as? NSObject.Type
+        settingsBridge?.perform(Selector(("setSkipPresentToMainScreen:")), with: VisionOSSkipPresent)
+        settingsBridge?.perform(Selector(("setEDRHeadroom:")), with: VisionOSEDRHeadroom)
+
         unityFramework.runEmbedded(withArgc: Int32(arguments.count), argv: argv, appLaunchOpts: nil)
     }
 
