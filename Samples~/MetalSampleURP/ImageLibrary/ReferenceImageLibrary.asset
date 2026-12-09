@@ -27,6 +27,7 @@ MonoBehaviour:
     m_SpecifySize: 1
     m_Name: one
     m_Texture: {fileID: 2800000, guid: 91d5a5367e8cc4af197f9a6e9ba37455, type: 3}
+    m_MovingImageType: 0
   - m_SerializedGuid:
       m_GuidLow: 4978971701070869852
       m_GuidHigh: 12591602569775636386
@@ -37,3 +38,5 @@ MonoBehaviour:
     m_SpecifySize: 1
     m_Name: two
     m_Texture: {fileID: 2800000, guid: 6be72c0c9936b4767b14f32a6a2c70dc, type: 3}
+    m_MovingImageType: 0
+  m_MovingImageType: 0

@@ -42,7 +42,9 @@ namespace UnityEditor.XR.VisionOS
         static bool s_AllowHDRDisplaySupportWasEnabled;
         static bool s_ToneMappingWasEnabled;
         static bool s_BloomHighQualityFilteringWasEnabled;
+#pragma warning disable CS0618
         static TierSettings s_PreviousTierSettings;
+#pragma warning restore CS0618
         static VisionOSSettings.ImmersionStyle s_PreviousImmersionStyle;
         static bool s_AlphaOutputWasEnabled;
         static bool s_UrpPostProcessAlphaOutputWasEnabled;

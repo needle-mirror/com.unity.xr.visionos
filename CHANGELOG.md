@@ -7,7 +7,13 @@ All notable changes to this package will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
-## [3.5.0-exp.1] - 2026-11-24
+## [4.0.0] - 2026-12-09
+
+### Changed
+- Release of 4.0.0.
+- Updated the AR Foundation dependency to 6.7.0.
+
+## [4.0.0-exp.1] - 2026-12-02
 
 ### Added
 
@@ -22,6 +28,20 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Fixed a crash at startup on device when object tracking uses a reference object library, caused by the loaded reference objects being freed while still in use.
 - Fixed poor performance in Metal and Hybrid apps until the headset is taken off and put back on. The engine waited for GPU completion every frame, which capped the frame rate below 90 fps until a pause/resume restarted the display subsystem. `SkipPresentToMainScreen` and the EDR headroom are now passed to the display provider before the engine starts, instead of after the compositor layer opens, which was too late for the display subsystem to pick them up.
 - Fixed compilation errors with AR Foundation 7.0, which renamed `ARSession` to `ARSessionManager` and `BoundedPlane` to `XRPlane`. This includes the Metal samples.
+
+### Security
+
+## [3.3.2] - 2026-10-08
+
+### Added
+
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
 
 ### Security
 

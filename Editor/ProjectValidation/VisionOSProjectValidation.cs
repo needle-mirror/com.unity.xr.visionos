@@ -53,6 +53,7 @@ namespace UnityEditor.XR.VisionOS
             }
         }
 
+#pragma warning disable CS0618
         static TierSettings GetTierSettings()
         {
             // Vision Pro is tier 2
@@ -64,6 +65,7 @@ namespace UnityEditor.XR.VisionOS
             // Vision Pro is tier 2
             EditorGraphicsSettings.SetTierSettings(BuildTargetGroup.VisionOS, GraphicsTier.Tier2, settings);
         }
+#pragma warning restore CS0618
 
         static bool CheckAppMode(VisionOSSettings.AppMode mode)
         {

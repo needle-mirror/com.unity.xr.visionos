@@ -300,13 +300,17 @@ namespace UnityEditor.XR.VisionOS
                 CheckPredicate = () =>
                 {
                     k_F16Format.Rule.Error = IsHDREnabled();
+#pragma warning disable CS0618
                     return GetTierSettings().hdrMode == CameraHDRMode.FP16;
+#pragma warning restore CS0618
                 },
                 FixIt = () =>
                 {
+#pragma warning disable CS0618
                     var tierSettings = GetTierSettings();
                     tierSettings.hdrMode = CameraHDRMode.FP16;
                     SetTierSettings(tierSettings);
+#pragma warning restore CS0618
                 },
                 IsRuleEnabled = () => VisionOSEditorUtils.IsLoaderEnabled() && AppModeSupportsMetal() && !HasUrpAsset() && AppSupportsMixedImmersion()
             },
@@ -324,11 +328,13 @@ namespace UnityEditor.XR.VisionOS
                 s_PreviousAppMode = settings.appMode;
                 s_PreviousImmersionStyle = settings.metalImmersionStyle;
                 s_HdrWasEnabled = IsHDREnabled();
+#pragma warning disable CS0618
                 s_PreviousTierSettings = GetTierSettings();
                 var newTierSettings = s_PreviousTierSettings;
                 newTierSettings.hdrMode = CameraHDRMode.R11G11B10;
                 newTierSettings.hdr = true;
                 SetTierSettings(newTierSettings);
+#pragma warning restore CS0618
                 settings.appMode = VisionOSSettings.AppMode.Metal;
                 settings.metalImmersionStyle = VisionOSSettings.ImmersionStyle.Automatic;
 
